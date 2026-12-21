@@ -2,7 +2,7 @@
 
 A reproducible research platform built on public NEM data (2022–2026). It identifies Victoria-relevant transmission constraints, predicts whether a constraint will bind in the next five-minute dispatch interval, explains the drivers with SHAP, and supports planning investigation through a cited-evidence RAG and agent prototype.
 
-It is a historical association and explainability study. It is not a power-flow simulator, an investment optimiser or an operational system, and it does not recommend investments or engineering solutions. Agent output uses investigation language only ("Investigate", "Assess", "Review", "Consider", "Evaluate").
+It is a historical association and explainability. It is not a power-flow simulator, an investment optimiser or an operational system, and it does not recommend investments or engineering solutions. Agent output uses investigation language only ("Investigate", "Assess", "Review", "Consider", "Evaluate").
 
 Full plan: [docs/PROJECT_PLAN.md](docs/PROJECT_PLAN.md). Target definition: [docs/target_definition.md](docs/target_definition.md).
 
